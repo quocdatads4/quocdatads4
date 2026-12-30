@@ -8,7 +8,7 @@
 
 [![Website](https://img.shields.io/badge/Website-datmarketing.edu.vn-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://datmarketing.edu.vn)
 [![Docs](https://img.shields.io/badge/Docs-docs.datmarketing.edu.vn-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white)](https://docs.datmarketing.edu.vn)
-[![YouTube](https://img.shields.io/badge/YouTube-@datmarketingTM-DC2626?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@datmarketingTM)
+[![YouTube](https://img.shields.io/badge/YouTube-@datmarketingai-DC2626?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@datmarketingai)
 [![Facebook](https://img.shields.io/badge/Facebook-datmarketingtm-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/datmarketingtm)
 [![Email](https://img.shields.io/badge/Email-info@datmarketing.edu.vn-059669?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@datmarketing.edu.vn)
 
@@ -78,7 +78,7 @@ I'm **Trần Quốc Đạt**, Founder & Director at **DATMarketing** (Ho Chi Min
 
 - 🌐 **Website**: [datmarketing.edu.vn](https://datmarketing.edu.vn)
 - 📖 **Tài liệu kỹ thuật**: [docs.datmarketing.edu.vn](https://docs.datmarketing.edu.vn)
-- 📺 **YouTube**: [@datmarketingTM](https://www.youtube.com/@datmarketingTM)
+- 📺 **YouTube**: [@datmarketingai](https://www.youtube.com/@datmarketingai)
 - 📘 **Facebook**: [facebook.com/datmarketingtm](https://www.facebook.com/datmarketingtm)
 - 💬 **Zalo**: [zalo.me/0373775375](https://zalo.me/0373775375)
 - ✉️ **Email**: [info@datmarketing.edu.vn](mailto:info@datmarketing.edu.vn)
