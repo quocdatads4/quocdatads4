@@ -30,8 +30,6 @@ I'm **Trần Quốc Đạt**, Founder & Director at **DATMarketing** (Ho Chi Min
 | :--- | :--- | :--- |
 | **[DATMarketing Platform](https://datmarketing.edu.vn)** | Nền tảng SaaS đa tenant tích hợp Website/CMS/SEO, CRM, LMS, Billing, Video Editor, Engineering Memory và Trung tâm điều phối Nhân sự AI Agent qua Streamable HTTP MCP. | `TypeScript` `Bun` `Nx` `Hono` `Next.js` `Refine v5` `Go` `PostgreSQL` |
 | **[Tin Học Sao Mai](https://tinhocsaomai.com)** & **[Luyện thi IC3](https://luyenthi.tinhocic3.edu.vn)** | Hệ thống EdTech & LMS quản lý trung tâm, trường học, lớp học, học liệu tương tác, ngân hàng câu hỏi và cổng luyện thi chứng chỉ tin học IC3 trực tuyến. | `TypeScript` `Next.js` `PostgreSQL` `Bun` |
-| **DATMCP** | Cổng kết nối MCP Gateway đa tenant viết bằng Go: chuyển đổi REST API sang MCP Tools qua YAML, proxy/hợp nhất nhiều upstream MCP server và phân quyền theo tenant. | `Go` `MCP` `YAML` `Docker` |
-| **DATframes** | Giao diện Web UI & MCP Control Plane cho quy trình dựng video và motion graphics tự động bằng HTML/CSS/JS. | `TypeScript` `Bun` `Turborepo` `MCP` `FFmpeg` |
 | **[iutea](https://iutea.datmarketing.edu.vn)** | Nền tảng quản trị chuỗi F&B và POS bán hàng (Admin, Staff POS, Customer Storefront & API). | `TypeScript` `Bun` `PostgreSQL` |
 
 ---
